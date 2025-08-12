@@ -55,10 +55,9 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     @Override
     public void deleteEmployee(Long employeeId) {
-        Employee employee = employeeRepository.findById(employeeId).orElseThrow(
-                () -> new ResourceNotFoundException("Employee is not Exist with given ID:  " + employeeId)
-        );
-
+        if (!employeeRepository.existsById(employeeId)) {
+            throw new ResourceNotFoundException("Employee does not exist with ID: " + employeeId);
+        }
         employeeRepository.deleteById(employeeId);
-    }
+    }    
 }
