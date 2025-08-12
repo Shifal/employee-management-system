@@ -1,0 +1,63 @@
+### Java ###
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.javadoc
+
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Gradle ###
+.gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IDEs ###
+# Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+### OS generated files ###
+.DS_Store
+Thumbs.db
+
+### Logs ###
+*.log
+logs/
+*.out
+
+### Docker ###
+*.pid
+docker-compose.override.yml
+.env
+
+### AWS / GCP Config (DON’T commit secrets) ###
+.aws/
+gcp-key.json
